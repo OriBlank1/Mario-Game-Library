@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mario Mainline Archive | 1985–2026</title>
+    <meta name="description" content="A comprehensive library of all mainline Super Mario platforming games released up to 2026.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <h1 class="app-title">Super Mario Archive</h1>
+        <p class="app-subtitle">The Complete Mario Experience</p>
+    </header>
+
+    <main class="container">
+        <div id="game-grid" class="game-grid">
+            <!-- Game cards injected via JS -->
+        </div>
+    </main>
+
+
+
+    <!-- Modal Overlay -->
+    <div id="game-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="modal-close" class="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-left">
+                <img id="modal-cover" class="modal-cover" src="" alt="Game Cover">
+            </div>
+            <div class="modal-right">
+                <h2 id="modal-title" class="modal-title">Game Title</h2>
+                <div id="modal-year" class="modal-year">Released: Year</div>
+                <p id="modal-synopsis" class="modal-synopsis">Synopsis.</p>
+                
+                <h3>Gameplay Previews</h3>
+                <div id="modal-gallery" class="gallery-grid">
+                    <!-- Gameplay images injected via JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
